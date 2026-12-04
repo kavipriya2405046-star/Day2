@@ -1,0 +1,12 @@
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter r,h:");
+        int r =sc.nextInt();
+        int h =sc.nextInt();
+        System.out.println("Surfacearea:" + ((2*3.14*r*r)+(2*3.14*r*h)));
+        System.out.println("Volume:" + (3.14*r*r*h));
+        
+    }
+}
