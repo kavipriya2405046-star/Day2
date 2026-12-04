@@ -1,0 +1,10 @@
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter b,h:");
+        int b =sc.nextInt();
+        int h =sc.nextInt();
+        System.out.println(0.5*b*h);
+    }
+}
